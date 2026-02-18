@@ -1,0 +1,26 @@
+# .aiexclude - Optimized for Saral & Rigveda Ventures
+
+# Dependencies & Environments
+node_modules/
+**/node_modules/
+venv/
+.venv/
+env/
+.env/
+**/__pycache__/
+*.pyc
+
+# Static Assets & Large Folders
+public/
+**/public/
+saraljson/
+**/saraljson/
+related data/
+**/related data/
+
+# Build & Version Control
+.git/
+dist/
+build/
+.next/
+out/
